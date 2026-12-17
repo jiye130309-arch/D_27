@@ -10,3 +10,5 @@ This project analyses Singapore’s rising HDB rental market to identify which t
 
 ## How to run the Streamlit dashboard
 1. Install required libraries:
+2. Run this command:
+python -m streamlit run app.py
